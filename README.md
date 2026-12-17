@@ -1,2 +1,16 @@
 # MLP-in-python-from-scratch
-Creating a multi-layer perceptron from scratch. 
+Creating a multi-layer perceptron from scratch. Will be used to guess  Inspired by magicalbat's video "coding a machine learning library in c from scratch" (https://www.youtube.com/watch?v=hL_n_GljC0I&t=2658s). Also a big thanks to Grant Sanderson from 3blue1brown, as his deep learning series was my introduction to machine learning. 
+
+### Background 
+Having started learning about AI and machine learning ~2 weeks ago, I thought it was about time to put some of theory to use. 
+
+### Objectives
+- Write code without using LLMs that can implement the theoretical concepts behind a simple MLP such as the graph structure, backpropagation, a cost/loss function and linear algebra. 
+- Hopefully the beginning of a long journey into AI :) 
+
+
+### Sources used 
+- 3blue1brown videos/website
+- Geeksforgeeks
+
+

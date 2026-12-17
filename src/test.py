@@ -1,0 +1,20 @@
+import linear_algebra as linalg
+
+m = linalg.Matrix(2,2)
+print(m.arr)
+m.alter((0,0), 5)
+m.alter((0,1), 8)
+m.alter((1,0), 2)
+m.alter((1,1), 4)
+print(m.arr)
+l = linalg.Matrix(3,2)
+print(l.arr)
+l.alter((0,0), 5)
+l.alter((0,1), 8)
+l.alter((1,0), 2)
+l.alter((1,1), 4)
+l.alter((2,0), 2)
+l.alter((2,1), 4)
+print(l.arr)
+
+print(linalg.MatOp.mult(l,m).arr)
