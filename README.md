@@ -1,5 +1,5 @@
 # MLP-in-python-from-scratch
-Creating a multi-layer perceptron from scratch. Will be used to guess  Inspired by magicalbat's video "coding a machine learning library in c from scratch" (https://www.youtube.com/watch?v=hL_n_GljC0I&t=2658s). Also a big thanks to Grant Sanderson from 3blue1brown, as his deep learning series was my introduction to machine learning. 
+Creating a multi-layer perceptron from scratch. Will be used to guess digits from the MNIST dataset. Inspired by magicalbat's video "coding a machine learning library in c from scratch" (https://www.youtube.com/watch?v=hL_n_GljC0I&t=2658s). Also a big thanks to Grant Sanderson from 3blue1brown, as his deep learning series was my introduction to machine learning. 
 
 ### Background 
 Having started learning about AI and machine learning ~2 weeks ago, I thought it was about time to put some of theory to use. 
