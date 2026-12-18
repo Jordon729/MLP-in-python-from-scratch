@@ -12,5 +12,5 @@ Having started learning about AI and machine learning ~2 weeks prior to the star
 ### Sources used 
 - 3blue1brown videos/website
 - Geeksforgeeks
-
+- Lecture 6: automatic differentiation from Toronto University https://www.cs.toronto.edu/~rgrosse/courses/csc421_2019/readings/L06%20Automatic%20Differentiation.pdf
 
