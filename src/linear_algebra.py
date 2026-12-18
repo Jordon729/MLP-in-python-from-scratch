@@ -1,5 +1,5 @@
 class Matrix(): 
-    def __init__(self, numRows, numColumns): # for vectors im going to use this class as well just with columns set to 1
+    def __init__(self, numRows: int, numColumns: int) -> None: # for vectors im going to use this class as well just with columns set to 1
         self.numRows = numRows
         self.numColumns = numColumns
         self.arr = []
@@ -39,6 +39,12 @@ class MatOp():
                 ans.alter((srowind, prowind), sum)
 
         return ans
+
+    def scale(m: Matrix, n: int) -> Matrix:
+        ans = Matrix(m.numRows, m.numColumns)
+        for rowind in range(m.numRows):
+            for colind in range(len(m.arr[rowind])):
+                ans.alter((rowind, colind), m.arr[rowind][colind] * ans)
     
     @staticmethod
     def add(m1: Matrix, m2: Matrix) -> Matrix:
@@ -54,5 +60,17 @@ class MatOp():
         for i in range(predicted.arr):
             cost += (predicted.arr[i][0] - actual.arr[i][0]) ** 2
         return int
+
+    @staticmethod
+    def relu(m: Matrix) -> Matrix:
+        ans = Matrix(m.numRows, m.numColumns)
+        for r in range (m.numRows):
+            for itemind in range(m.numColumns):
+                term = m.arr[r][itemind]
+                if term < 0:
+                    term = 0
+                ans.alter((r, itemind), term)
+
+        return ans
     
 

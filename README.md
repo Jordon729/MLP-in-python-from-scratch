@@ -12,5 +12,7 @@ Having started learning about AI and machine learning ~2 weeks ago, I thought it
 ### Sources used 
 - 3blue1brown videos/website
 - Geeksforgeeks
+- https://keras.io/
+
 
 
